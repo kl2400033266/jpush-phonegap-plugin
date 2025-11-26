@@ -30,3 +30,22 @@
 
 
 
+
+
+## Important Notes for Developers
+
+### Version Compatibility
+This plugin requires:
+- **iOS**: Minimum version 5.9.0 or higher
+- **Android**: Minimum version 5.9.0 or higher
+
+### Troubleshooting Guide
+If you encounter SDK version mismatches, ensure that:
+1. All SDK versions are properly updated in your project configuration
+2. Check that plugin.xml files reference the correct SDK paths
+3. Verify that package.json dependencies are aligned with the native SDK versions
+
+### Best Practices
+- Always keep your SDKs updated to the latest compatible version
+- Test on both Android and iOS platforms before deployment
+- Review the official documentation at the provided links for platform-specific guidelines
